@@ -30,6 +30,10 @@ The aforementioned methods blocking questioning comments include:
 - 关闭相关视频的评论渠道；
 - 拉黑质疑者账号于哔哩哔哩。
 
+I'm so frightened but amused that I miscommited a PR of this readme to the original repo LMAO.
+
+我意外给这介绍文本的 PR 提交到原库，吓哭了，难绷。
+
 Original readme text below. / 以下是原介绍文本。
 
 # MoSans
