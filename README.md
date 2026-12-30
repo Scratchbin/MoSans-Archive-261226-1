@@ -8,7 +8,14 @@
 
 ***(en)***
 
-Since the copyright dispute of the typefaces was discovered, the original author of this font series has been consistently blocking related questions and has now very likely hidden one of the involved repos, *Tinglu Wenkai* (https://github.com/Euphrosina/TingLuWenKai, archived as https://github.com/Scratchbin/TingLuWenKai-archive-261226-1). At the same time, the original author has been trying to defend themself by alleged unfortunate backgrounds that are clearly suspicious according to open-source information discovered.
+Since the copyright dispute of the typefaces was discovered, the original author of this font series has been consistently blocking related questions and has now very likely deleted or hidden these of the involved repos:
+
+- *Tinglu Wenkai* (https://github.com/Euphrosina/TingLuWenKai, archived as https://github.com/Scratchbin/TingLuWenKai-archive-261226-1)
+  - Infringement on *Tsanger Jinkai* (仓耳今楷);
+- *Anthropic Sans CJK Extension* (https://github.com/Euphrosina/AnthropicSans-CJK-Extension, archived as https://github.com/Scratchbin/AnthropicSans-CJK-Extension-Archive-261226-1); and
+- *Anthropic Serif CJK Extension* (https://github.com/Moirania/Anthropic-Serif-CJK-Extension, archived as https://github.com/Scratchbin/Anthropic-Serif-CJK-Extension-Archive-261226-1).
+
+At the same time, the original author has been trying to defend themself by alleged unfortunate backgrounds that are clearly suspicious according to open-source information discovered.
 
 **Caution is strongly advised on some behaviours in this series of copyright disputes.**
 
@@ -20,7 +27,14 @@ The aforementioned methods blocking questioning comments include:
 
 ***(zh-CN)***
 
-该系列字体的原作者自被发现版权争议起一向阻止相关质疑声且至今已经极可能隐藏涉事库之一「汀鹭文楷」(https://github.com/Euphrosina/TingLuWenKai, 存档为 https://github.com/Scratchbin/TingLuWenKai-archive-261226-1). 同时，该作者试图自辩以既有不幸人设其明显可疑据已被发掘的开源信息。
+该系列字体的原作者自被发现版权争议起一向阻止相关质疑声且至今已经极可删除或能隐藏涉事库其中以下：
+
+- 汀鹭文楷(https://github.com/Euphrosina/TingLuWenKai, 存档为 https://github.com/Scratchbin/TingLuWenKai-archive-261226-1)
+  - 侵权仓耳今楷；
+- Anthropic Sans CJK Extension (https://github.com/Euphrosina/AnthropicSans-CJK-Extension, 存档为 https://github.com/Scratchbin/AnthropicSans-CJK-Extension-Archive-261226-1); 和
+- Anthropic Serif CJK Extension (https://github.com/Moirania/Anthropic-Serif-CJK-Extension, 存档为 https://github.com/Scratchbin/Anthropic-Serif-CJK-Extension-Archive-261226-1).
+
+同时，该作者试图自辩以既有不幸人设其明显可疑据已被发掘的开源信息。
 
 **本人强烈建议谨慎看待该系列版权争议中部分人员的表现。**
 
