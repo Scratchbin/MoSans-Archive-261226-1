@@ -3,6 +3,8 @@
 > This fork repository is to archive MoSans (https://github.com/Euphrosina/MoSans), a typeface controversial with its usage of open source licensing on glyphs appropriating commercial typefaces: MiSans (Hanyi) and Favorit (Dinamo).
 >
 > 此派生仓库旨在归档 MoSans (https://github.com/Euphrosina/MoSans); 该字体存在争议于试图使用开源许可协议但其字形盗用自商业字体 MiSans (汉仪) 和 Favorit (Dinamo).
+>
+>  See comparison report in / 对比报告见 https://github.com/Des-Magmeta/Font-and-prooF/blob/main/Images/Fake-Open-source/MoSans/README.md
 
 ## IMPORTANT/重要: On PR behaviours of original author / 关于原作者的公关行为
 
